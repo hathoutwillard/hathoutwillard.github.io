@@ -2,76 +2,73 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://hathoutwillard.github.io/</loc>
+    <loc>http://localhost:1313/</loc>
     <lastmod>2026-09-04T15:19:27-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/posts/98altelandstrasse/</loc>
+    <loc>http://localhost:1313/posts/98altelandstrasse/</loc>
     <lastmod>2026-09-04T15:19:27-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/posts/</loc>
+    <loc>http://localhost:1313/posts/</loc>
     <lastmod>2026-09-04T15:19:27-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/tags/review/</loc>
+    <loc>http://localhost:1313/tags/review/</loc>
     <lastmod>2026-09-04T15:19:27-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/tags/</loc>
+    <loc>http://localhost:1313/tags/</loc>
     <lastmod>2026-09-04T15:19:27-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/tags/travel/</loc>
+    <loc>http://localhost:1313/tags/travel/</loc>
     <lastmod>2026-09-04T15:19:27-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/posts/cool_things/</loc>
-    <lastmod>2026-07-07T23:32:54-07:00</lastmod>
-  </url><url>
-    <loc>https://hathoutwillard.github.io/posts/enph253/</loc>
+    <loc>http://localhost:1313/posts/enph253/</loc>
     <lastmod>2025-08-18T23:31:48-07:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/tags/stem/</loc>
+    <loc>http://localhost:1313/tags/stem/</loc>
     <lastmod>2025-08-18T23:31:48-07:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/posts/coop1/</loc>
+    <loc>http://localhost:1313/posts/coop1/</loc>
     <lastmod>2025-05-11T13:37:27-07:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/posts/studentmachineshop/</loc>
+    <loc>http://localhost:1313/posts/studentmachineshop/</loc>
     <lastmod>2025-02-16T21:19:45-08:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/posts/cpen221/</loc>
+    <loc>http://localhost:1313/posts/cpen221/</loc>
     <lastmod>2025-01-05T13:37:47-08:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/tags/cross-stitch/</loc>
+    <loc>http://localhost:1313/tags/cross-stitch/</loc>
     <lastmod>2024-09-08T14:14:37-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/posts/diyframe/</loc>
+    <loc>http://localhost:1313/posts/diyframe/</loc>
     <lastmod>2024-09-08T14:14:37-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/tags/woodworking/</loc>
+    <loc>http://localhost:1313/tags/woodworking/</loc>
     <lastmod>2024-09-08T14:14:37-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/posts/otherlaserstuff/</loc>
+    <loc>http://localhost:1313/posts/otherlaserstuff/</loc>
     <lastmod>2024-08-26T18:28:32-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/posts/lasercutmap/</loc>
+    <loc>http://localhost:1313/posts/lasercutmap/</loc>
     <lastmod>2024-08-23T13:53:49-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/posts/xstitchstand/</loc>
+    <loc>http://localhost:1313/posts/xstitchstand/</loc>
     <lastmod>2024-07-25T00:37:38-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/posts/1000pi/</loc>
+    <loc>http://localhost:1313/posts/1000pi/</loc>
     <lastmod>2024-07-18T00:25:02-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/tags/theatre/</loc>
+    <loc>http://localhost:1313/tags/theatre/</loc>
     <lastmod>2024-07-18T00:25:02-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/tags/meta/</loc>
+    <loc>http://localhost:1313/tags/meta/</loc>
     <lastmod>2024-07-13T22:06:38-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/posts/my-very-own-blog/</loc>
+    <loc>http://localhost:1313/posts/my-very-own-blog/</loc>
     <lastmod>2024-07-13T22:06:38-05:00</lastmod>
   </url><url>
-    <loc>https://hathoutwillard.github.io/about/</loc>
+    <loc>http://localhost:1313/about/</loc>
   </url><url>
-    <loc>https://hathoutwillard.github.io/courses/</loc>
+    <loc>http://localhost:1313/courses/</loc>
   </url><url>
-    <loc>https://hathoutwillard.github.io/categories/</loc>
+    <loc>http://localhost:1313/categories/</loc>
   </url>
 </urlset>
